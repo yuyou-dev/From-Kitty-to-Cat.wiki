@@ -1,1 +1,1 @@
-Welcome to the synthetic-big-cat wiki!
+Welcome to the "From Kitty to Cat" wiki!
